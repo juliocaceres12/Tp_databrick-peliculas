@@ -6,9 +6,7 @@ de películas con PySpark, Spark SQL y Delta Lake en Databricks Free Edition.
 
 ## Contenido
 - `notebook/`: notebook exportado (.ipynb y .html)
-- `data/peliculas_sucio.csv`: dataset de [fuente], con nulos y duplicados
-  agregados artificialmente con fines didácticos
-- `data/registro_modificaciones.csv`: detalle de las modificaciones
+- `data/pelicula.csv
 
 ## Etapas
 Configuración, carga y exploración, transformaciones, Delta Lake y visualización.
